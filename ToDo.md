@@ -4,6 +4,7 @@
 
 ### Improve
 
+* Add ValidateScript to -Session Parameter
 * Add -WhatIf to Invoke-ICXCommand
 * Add Screenshot to documentation: Get-ICXVLAN
 
