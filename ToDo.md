@@ -1,8 +1,8 @@
 # ToDo - Branch:Dev
 
-### Fix
+### Fix:
 
-### Improve
+### Improve:
 
 * Add -WhatIf to Invoke-ICXCommand
 * Add Screenshot to documentation: Get-ICXVLAN
@@ -14,6 +14,6 @@
 * Remove-ICXVLAN
 * Test-ICXVLAN
 
-### Idea
+### Ideas:
 
 * Backup Script/Function to run as task
