@@ -5,7 +5,6 @@
 ### Improve:
 
 * Add -WhatIf to Invoke-ICXCommand
-* Add Screenshot to documentation: Get-ICXVLAN
 
 ### Add Function:
 
