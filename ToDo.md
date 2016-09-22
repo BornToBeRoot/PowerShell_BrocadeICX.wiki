@@ -4,8 +4,6 @@
 
 ### Improve:
 
-* Add -WhatIf to Invoke-ICXCommand
-
 ### Add Function:
 
 * Set-ICXVLAN
