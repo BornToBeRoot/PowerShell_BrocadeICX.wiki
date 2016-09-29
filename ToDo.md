@@ -4,7 +4,7 @@
 
 ### Improve:
 
-Show access mode in icxsession --> ICXSession.AccessMode = (User|Privileged|Config)
+
 
 ### Add Function:
 
